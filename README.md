@@ -1,5 +1,7 @@
 📚 NEXUS NOTEWISE AI
 
+🌐 Live Demo: "NEXUS NOTEWISE AI" (https://nexus-notewise-ai-puhh7frpijcka6d6ls9xo3.streamlit.app/)
+
 Intelligent Document Research Assistant | RAG-Based AI Application
 
 NEXUS NOTEWISE AI is an AI-powered document research assistant that allows users to upload PDF study materials, ask natural-language questions, and receive context-aware answers with relevant source page references.
